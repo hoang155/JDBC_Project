@@ -3,6 +3,7 @@ package presentation;
 import dao.IAdminDAO;
 import dao.impl.AdminDAOImpl;
 import model.Admin;
+import utils.MenuUtil;
 
 import java.util.Scanner;
 
@@ -12,6 +13,7 @@ public class MainMenu {
     private boolean loggedIn = false;
     public void start() {
         while (true) {
+            MenuUtil.clearScreen();
             System.out.println("\n========== HỆ THỐNG QUẢN LÝ CỬA HÀNG ==========");
             System.out.println("1. Đăng nhập Admin");
             System.out.println("2. Thoát");
@@ -66,7 +68,7 @@ public class MainMenu {
 
             switch (choice) {
                 case 1:
-                    productView.displayMenu();
+                    productView.menu();
                     break;
                 case 2:
                     System.out.println("Tính năng Quản lý Khách hàng gọi tại đây.");

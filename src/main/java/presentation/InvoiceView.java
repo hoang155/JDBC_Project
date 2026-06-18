@@ -3,6 +3,7 @@ package presentation;
 import business.IInvoiceService;
 import business.impl.InvoiceServiceImpl;
 import model.Invoice;
+import utils.MenuUtil;
 
 import java.util.Scanner;
 
@@ -11,6 +12,7 @@ public class InvoiceView {
     private Scanner scanner = new Scanner(System.in);
 
     public void displayMenu() {
+        MenuUtil.clearScreen();
         System.out.println("\n========== QUẢN LÝ HÓA ĐƠN ==========");
         System.out.println("1. Hiển thị danh sách hóa đơn");
         System.out.println("2. Thêm mới hóa đơn");
